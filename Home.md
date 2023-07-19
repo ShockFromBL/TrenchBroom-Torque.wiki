@@ -1,1 +1,1 @@
-Welcome to the TrenchBroom-Torque wiki!
+Click on the sections on the right for more information.
